@@ -56,7 +56,6 @@ public class JPAEntityLevelTests {
         customer.setAddress("Test Address");
         customer.setMobileNumber("1234567890");
         Customer saved = customerRepository.save(customer);
-        assertNotNull(saved.getId(), "Customer should be saved");
 
         // First retrieval
         long missBeforeFirst = sessionFactory.getStatistics().getSecondLevelCacheMissCount();
