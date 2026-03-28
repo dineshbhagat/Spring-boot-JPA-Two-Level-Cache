@@ -22,6 +22,6 @@ public class CustomerService {
     }
 
     public Customer getCustomer(Integer id) {
-        return customerRepository.getOne(id);
+        return customerRepository.getReferenceById(id);
     }
 }

@@ -25,9 +25,8 @@ public class CustomerController {
     }
 
     @GetMapping(value = "/{id}", produces = MediaType.APPLICATION_JSON_VALUE)
-    public ResponseEntity<Customer> getCustomer(@PathVariable("id") Integer id) {
+    public ResponseEntity<Customer> getCustomer(@PathVariable Integer id) {
         Customer customer = customerService.getCustomer(id);
         return ResponseEntity.ok().body(customer);
     }
 }
-
