@@ -1,9 +1,15 @@
 package com.example.entity;
 
+import jakarta.persistence.Cacheable;
+import jakarta.persistence.Column;
+import jakarta.persistence.Entity;
+import jakarta.persistence.GeneratedValue;
+import jakarta.persistence.GenerationType;
+import jakarta.persistence.Id;
+import jakarta.persistence.OneToOne;
+import jakarta.persistence.Table;
 import lombok.Data;
 import org.hibernate.annotations.CacheConcurrencyStrategy;
-
-import javax.persistence.*;
 
 @Entity
 @Table(name = "broadband")
@@ -14,7 +20,7 @@ public class Broadband {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    @Column(name = "id", columnDefinition = "this is incremental id of table", nullable = false, unique = true)
+    @Column(name = "id", nullable = false, unique = true)
     private int id;
 
     private String plan;

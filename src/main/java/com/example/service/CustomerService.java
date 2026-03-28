@@ -16,12 +16,12 @@ public class CustomerService {
 
     public Page<Customer> getAllCustomers() {
         Sort sort = Sort.by(Sort.Order.by("mobileNumber"));
-        PageRequest pageRequest = PageRequest.of(1, 5, sort);
+        PageRequest pageRequest = PageRequest.of(0, 5, sort);
 
         return customerRepository.findAll(pageRequest);
     }
 
     public Customer getCustomer(Integer id) {
-        return customerRepository.getOne(id);
+        return customerRepository.findById(id).orElse(null);
     }
 }
