@@ -23,7 +23,7 @@ Check the first request trace:
 **First Request**
 
 ```shell
-curl -k 'http://localhost:8080/article/1'
+curl -k 'http://localhost:9010/all'
 ```
 
 *Duration:213.689ms Services:2 Depth:2 Total Spans:15*
@@ -56,7 +56,7 @@ Flow:
 **Second Request**
 
 ```shell
-curl -k 'http://localhost:8080/article/1'
+curl -k 'http://localhost:9010/1'
 ```
 
 *Duration: 19.206ms Services:2 Depth:2 Total Spans:7*  
